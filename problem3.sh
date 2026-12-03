@@ -10,3 +10,11 @@ chmod 500 private.sh
 
 # 최종 파일 권한 확인
 ls -l private.sh
+
+# [추가내용] 권한 변경 후 파일의 상세 변경 이력을 change_log.txt에 기록
+{
+    echo "=== 권한 변경 이력 ==="
+    echo "변경 시각: $(date)"
+    echo "변경 내용: private.sh 권한을 500 (r-x------)으로 변경"
+    echo "변경 후 파일 상태: $(ls -l private.sh)"
+} >> change_log.txt
