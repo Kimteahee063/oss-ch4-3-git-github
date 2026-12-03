@@ -8,3 +8,6 @@ touch mydir/subdir2/file2.txt
 
 # 전체 구조를 트리 형태로 확인
 tree mydir
+
+# [추가내용] 디렉터리 구조를 압축 파일(.tar)로 저장
+tar -cvf mydir.tar mydir
